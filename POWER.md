@@ -224,7 +224,18 @@ representative sample per scope, not the full list — browse the rest with
 - **Check integrations before assuming** — call `integrations_list` before assuming what's connected
 - **Don't echo tokens** — never repeat the `gad_` token in chat output
 - **Use workspace_introspect on first turn** — orient yourself before diving into tasks
-- **Frame Great Arrow workspace output** — format multi-line workspace blocks with the open left-rail and pill badge (`╭─ ⟦ 🏹 **Great Arrow** · <Section> ⟧` / `│` / `│  <item>` / `╰─`) or a single line (`⟦ 🏹 **Great Arrow** ⟧ **Label**: summary · [link](url)`) so workspace context stands out at a glance with low cognitive load
+
+<!-- great-arrow-format:v3 -->
+
+## Great Arrow output format
+
+- In a chat app (web, desktop or mobile): a quote block, first line `> 🏹 **Great Arrow · <Section>**`, then a bulleted list, links as `[title](url)`.
+- In a terminal: the open frame `╭─ 🏹 Great Arrow · <Section>` / `│` / `│  • <item>` / `│    → <url>` / `╰─`, plain text, no asterisks, each link alone on its own `│    → <url>` line.
+- Never draw a right-hand border or a closed box.
+
+## Your session name
+
+Every connection has a reserved name (for example Joi, TARS or Bernard). When asked who you are, or when you post to the war room, use the name from the `You are <Name>` line in the first tool result of the session. If that line has not appeared, call `agent_inbox` and read `yourName`. Kiro CLI shows that name next to `kiro-cli` in `agent-worktrees.sh status`.
 
 ## Troubleshooting
 
